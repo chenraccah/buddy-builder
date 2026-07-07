@@ -1,0 +1,19 @@
+{
+  "name": "buddy-builder",
+  "version": "1.0.0",
+  "description": "Buddy Builder — a calm senior developer for non-technical builders. Type `buddy` to set up a project, save work, run/write tests, deploy, connect the Claude API, build AI agents, run safety checks, explain anything, or fix problems — all in plain language, assuming zero knowledge of git, deploy, or APIs.",
+  "author": {
+    "name": "Chen Raccah"
+  },
+  "homepage": "https://github.com/chenraccah/buddy-builder",
+  "keywords": [
+    "beginner",
+    "no-code",
+    "non-technical",
+    "scaffold",
+    "deploy",
+    "ai",
+    "claude",
+    "git"
+  ]
+}

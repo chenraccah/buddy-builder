@@ -1,0 +1,13 @@
+{
+  "name": "buddy-builder",
+  "owner": {
+    "name": "Chen Raccah"
+  },
+  "plugins": [
+    {
+      "name": "buddy-builder",
+      "source": "./buddy-builder",
+      "description": "A calm senior developer for non-technical builders. Type `buddy` to build, save, test, deploy, and add AI — all in plain language."
+    }
+  ]
+}
